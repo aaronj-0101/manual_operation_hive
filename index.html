@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manual de Soporte - Hive</title>
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#0f172a;
+    color:#e2e8f0;
+    display:flex;
+}
+.sidebar{
+    width:280px;
+    background:#111827;
+    height:100vh;
+    overflow-y:auto;
+    position:fixed;
+    padding:20px;
+    border-right:1px solid #1e293b;
+}
+.sidebar h2{
+    color:white;
+}
+.sidebar a{
+    display:block;
+    color:#cbd5e1;
+    text-decoration:none;
+    margin:10px 0;
+    padding:8px;
+    border-radius:8px;
+}
+.sidebar a:hover{
+    background:#1e293b;
+}
+.content{
+    margin-left:300px;
+    padding:40px;
+    max-width:1200px;
+}
+.section{
+    background:#111827;
+    padding:24px;
+    margin-bottom:24px;
+    border-radius:16px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+h1,h2,h3{
+    color:white;
+}
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:16px;
+}
+table th, table td{
+    border:1px solid #334155;
+    padding:12px;
+    text-align:left;
+}
+table th{
+    background:#1e293b;
+}
+img{
+    max-width:100%;
+    border-radius:12px;
+    margin-top:16px;
+}
+.collapsible{
+    cursor:pointer;
+    background:#1e293b;
+    padding:14px;
+    border-radius:10px;
+    margin-top:12px;
+    font-weight:bold;
+}
+.collapse-content{
+    display:none;
+    padding-top:14px;
+}
+.search{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+@media(max-width:900px){
+    body{
+        flex-direction:column;
+    }
+    .sidebar{
+        position:relative;
+        width:100%;
+        height:auto;
+    }
+    .content{
+        margin-left:0;
+        padding:20px;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="sidebar">
+<h2>Manual Hive</h2>
+<input type="text" class="search" id="searchInput" placeholder="Buscar sección...">
+
+<a href="#intro">Introducción</a>
+<a href="#section1">1. Vista general del Centro de Operaciones</a><a href="#section2">2. Encabezado y KPIs</a><a href="#section3">3. Mapa en vivo</a><a href="#section4">4. Drivers:</a><a href="#section5">5. Horarios</a><a href="#section6">6. Recargas</a><a href="#section7">7. Extracción</a><a href="#section8">8. Órdenes</a><a href="#section9">9. Transferencias</a><a href="#section10">10. Tiendas</a><a href="#section11">11. Chats</a><a href="#section12">12. Control Panel/Config</a><a href="#section13">13. Flujos de soporte paso a paso</a><a href="#section14">14. Buenas prácticas</a><a href="#section15">15. Prioridades Operativas</a><a href="#section16">1. Órdenes sin driver asignado.</a><a href="#section17">2. Transferencias pendientes de validación.</a><a href="#section18">3. Pedidos demorados o detenidos.</a><a href="#section19">4. Tiendas sin respuesta.</a><a href="#section20">5. Chats activos de clientes.</a><a href="#section21">6. Recargas y solicitudes administrativas.</a><a href="#section22">16. Tiempos Máximos Recomendados</a><a href="#section23">17. Errores Críticos</a><a href="#section24">18. Escalamiento al Supervisor</a><a href="#section25">19. Indicadores de Desempeño (KPIs)</a><a href="#section26">20. Criterios de Calidad Operativa</a></div><div class='content'>
+<div class="section" id="intro">
+<h1>Manual de Soporte — Centro de Operaciones (Hive)</h1>
+<p>Versión interactiva y responsiva del manual operativo.</p>
+</div>
+<p>Manual de Soporte — Centro de Operaciones (Hive)</p><img src="images/img_1.jpeg" alt="captura"><p>Documento de inducción para nuevos miembros del equipo de soporte. Cubre toda la sección /operations con capturas de pantalla anotadas y el detalle botón por botón de la tarjeta de orden.</p><img src="images/img_2.png" alt="captura">
+        <div class="section" id="section1">
+        <div class="collapsible">1. Vista general del Centro de Operaciones</div>
+        <div class="collapse-content">
+        <img src="images/img_3.png" alt="captura"><p>La pantalla se divide en tres zonas:</p><img src="images/img_4.png" alt="captura"><p>Encabezado superior: KPIs del día, meta, ciudad activa y operador.</p><img src="images/img_5.png" alt="captura"><p>Zona inferior: mapa en vivo + paneles de Drivers, Horarios, Recargas y Extracción.</p><img src="images/img_6.png" alt="captura">
+        <div class="section" id="section2">
+        <div class="collapsible">2. Encabezado y KPIs</div>
+        <div class="collapse-content">
+        <img src="images/img_7.png" alt="captura"><p>De izquierda a derecha:</p><img src="images/img_8.png" alt="captura"><p>Órdenes Actuales (6) — total de pedidos vivos en este momento.</p><img src="images/img_9.jpeg" alt="captura"><p>Meta de hoy (anillo 0%) — progreso vs. meta diaria; Prom. 5d +30% indica el comparativo de los últimos 5 días.</p><img src="images/img_10.png" alt="captura"><p>Órdenes 0/151 — completadas vs. meta de pedidos del día.</p><img src="images/img_11.png" alt="captura"><p>Comisiones $0.00 / $210.41 — generadas vs. meta económica.</p><img src="images/img_12.png" alt="captura"><p>Faltan $210.41 — diferencia para alcanzar la meta.</p><img src="images/img_13.png" alt="captura"><p>Ciudad Abierta — selector de ciudad activa (verde = abierta).</p><img src="images/img_14.jpeg" alt="captura"><p>Operador Estefanía Isa — quién tiene la sesión; flecha = &quot;Cambiar operador&quot;.</p><img src="images/img_15.png" alt="captura">
+        <div class="section" id="section3">
+        <div class="collapsible">3. Mapa en vivo</div>
+        <div class="collapse-content">
+        <img src="images/img_16.jpeg" alt="captura"><p>Chips superiores (filtros):</p><img src="images/img_17.png" alt="captura"><p>Sin repartidor — pedidos pendientes de asignación.</p><img src="images/img_18.png" alt="captura"><p>Recogiendo — drivers retirando pedido en la tienda.</p><img src="images/img_19.png" alt="captura"><p>En camino — drivers en ruta hacia el cliente.</p><img src="images/img_20.jpeg" alt="captura"><p>Drivers libres — repartidores disponibles.</p><img src="images/img_21.png" alt="captura"><p>Controles del mapa: zoom in/out, botones Rutas reales y Ruta de orden, y toggle inferior Estado de Órdenes ▲ para abrir/cerrar la leyenda.</p><img src="images/img_22.png" alt="captura"><p>Iconografía dentro del mapa:</p><img src="images/img_23.png" alt="captura"><p>Triángulos verdes con iniciales (PF, WA, RM, JB, AG…) = repartidores.</p><img src="images/img_24.png" alt="captura"><p>Cuadrados con logo = tiendas.</p><img src="images/img_25.jpeg" alt="captura"><p>Pines naranjas con ! = clientes con pedido activo.</p><img src="images/img_26.png" alt="captura"><p>Etiquetas como 5m, 3m indican minutos transcurridos.</p><img src="images/img_27.png" alt="captura">
+        <div class="section" id="section4">
+        <div class="collapsible">4. Drivers:</div>
+        <div class="collapse-content">
+        <img src="images/img_28.jpeg" alt="captura"><p>  Contador 19 conectados arriba a la derecha.</p><img src="images/img_29.png" alt="captura"><p>  Buscador por nombre.</p><img src="images/img_30.png" alt="captura"><p>  Pestañas: Libres / En orden / Todos (cada una con contador).</p><p>  Barra horizontal proporcional: Libres • En orden • Off.</p><p>Cada fila muestra avatar, nombre, estado (Libre, En orden, Off) y badges de pedidos activos (ej. #664925). A la derecha hay tres iconos:</p>
+        <div class="section" id="section5">
+        <div class="collapsible">5. Horarios</div>
+        <div class="collapse-content">
+        <p>Selector semanal LUN→DOM (el día activo se resalta).</p><p>Bloques agrupados por Mañana (4 bloques · 10 reservas) y Tarde (11 bloques · 66 reservas).</p><p>Cada hora indica: hora, barra de ocupación, reservados/total (ej. 3/19) y porcentaje (ej. 16%).</p><p>Los avatares dentro de un bloque muestran qué drivers están reservados.</p><p>Uso en soporte: validar cobertura antes de prometer tiempos al cliente y detectar bloques con baja ocupación.</p>
+        <div class="section" id="section6">
+        <div class="collapsible">6. Recargas</div>
+        <div class="collapse-content">
+        <p>Pestañas: Por aprobar y Hoy (con contador).</p><p>Buscador por nombre o referencia.</p><p>Estado vacío: Todo al día — No hay recargas pendientes.</p><p>Flujo: cuando un driver envía un comprobante, validarlo aquí y aprobar o rechazar (Actualmente se aprueban automaticamente).</p>
+        <div class="section" id="section7">
+        <div class="collapsible">7. Extracción</div>
+        <div class="collapse-content">
+        <p>Lista de solicitudes de retiro de saldo de drivers</p>
+        <div class="section" id="section8">
+        <div class="collapsible">8. Órdenes</div>
+        <div class="collapse-content">
+        <p>Buscador (tienda, cliente o # de orden) + cuatro pestañas con contador:</p><p>Transferencia Pendiente — pago por transferencia aún no validado.</p><p>Recibida — ordenes esperando validación del local</p><p>Preparando — la tienda confirmó y está cocinando.</p><p>Lista — pedido empacado, esperando driver/transición a &quot;En Camino&quot;.</p><p>En camino — ordenes camino a ser entregadas</p><p>Completada — entregada (cierre).</p><p>Cancelada — ordenes que han sido canceladas (Operador debe revisar movito)</p><p>8.1 Anatomía de una tarjeta de orden</p><p>A continuación, cada elemento numerado de arriba hacia abajo.</p><p>Logo + nombre de la tienda (Rico Mote-Pedro Moncayo). Identifica el comercio. Hacer clic abre la ficha de tienda.</p><p>👤 Nombre del cliente (Andrea):  Nombre registrado.</p><p>🟪 167 órd: Histórico de pedidos del cliente (sirve para detectar clientes recurrentes/VIP).</p><p>💬 Botón WhatsApp: Abre WhatsApp Web con el número del cliente</p><p>📞 Botón Llamar: Lanza la llamada al teléfono registrado del cliente.</p><p>Asignación y método de pago:</p><p>Detalle de productos:</p><p>Línea por producto: cantidad × producto … precio (ej. x1 Rico Mote $2.66).</p><p>Sub-bloques con extras o características (ej. Extras / 1 Queso +$0.35).</p><p>Si hay mensaje del cliente, aparece como burbuja resaltada (💬 podría ayudarnos con salsas aparte porfavor).</p><p>+1 más… aparece cuando hay productos colapsados — clic para expandir.</p><p>Totales:</p><p>Cuando hay descuentos (ej. Desc. Jama), aparecen tachados ($3.25 → $2.92).</p><p>Acciones de transición:</p><p>En estado Completada estos botones desaparecen y la tarjeta queda solo informativa.</p>
+        <div class="section" id="section9">
+        <div class="collapsible">9. Transferencias</div>
+        <div class="collapse-content">
+        <p>Cuatro pestañas:</p><p>En Espera — comprobantes recibidos pendientes de validación (acción manual).</p><p>Aprobadas — ya validadas correctamente.</p><p>Automáticas — conciliadas por el sistema.</p><p>Rechazadas — comprobantes inválidos o duplicados.</p><p>Flujo de soporte: abrir la transferencia → cotejar banco / monto / referencia con el comprobante del cliente → Aprobar o Rechazar. Si se rechaza, contactar al cliente desde la tarjeta de orden vinculada.</p>
+        <div class="section" id="section10">
+        <div class="collapsible">10. Tiendas</div>
+        <div class="collapse-content">
+        <p>Buscador (Buscar tienda…).</p><p>Pestañas Abiertas / Cerradas.</p><p>Paginación inferior (1-10 de 44, 1/5).</p><p>A la derecha de cada tienda hay 2 botones:</p>
+        <div class="section" id="section11">
+        <div class="collapsible">11. Chats</div>
+        <div class="collapse-content">
+        <p>Acordeón Chats del día + buscador (Buscar orden o mensaje…). Lista las conversaciones activas vinculadas a pedidos del día. Estado vacío: No hay chats hoy.</p>
+        <div class="section" id="section12">
+        <div class="collapsible">12. Control Panel/Config</div>
+        <div class="collapse-content">
+        <p>Acordeón maestro con cuatro sub-secciones que controlan la operación global de la ciudad.</p><p>12.1 Soporte al Cliente</p><p>ATENDIENDO AHORA — operador con sesión activa (avatar, nombre, número, rol).</p><p>Botón a la derecha para cambiar operador.</p><p>EQUIPO DISPONIBLE — lista de operadores con su número y badge Activo cuando están conectados.</p><p>12.2 Ciudad y Delivery</p><p>Estado de la ciudad (botones excluyentes):</p><p>Recargos Delivery (toggles, combinables):</p><p>12.3 Bancos</p><p>Lista de bancos habilitados para recibir transferencias con badge Activo / Inactivo. En el ejemplo: B. Pichincha, B. Produbanco, B. Internacional, B. Pacífico, B. Guayaquil, ¡DE UNA! B.P.</p><p>Soporte: si un banco está caído, marcarlo como Inactivo para que no aparezca en el checkout del cliente.</p><p>12.4 Métodos de Pago</p><p>Tres métodos globales con toggle Activo/Inactivo:</p><p>Efectivo</p><p>Transferencia</p><p>Tarjeta</p><p>Soporte: desactivar un método si presenta fallas (ej. pasarela de tarjeta caída).</p>
+        <div class="section" id="section13">
+        <div class="collapsible">13. Flujos de soporte paso a paso</div>
+        <div class="collapse-content">
+        <p>A. Cliente reclama pedido demorado</p><p>Pedir el # de orden y buscarlo en Órdenes.</p><p>Verificar driver y minutos transcurridos en la cabecera.</p><p>Si la tienda no ha pasado a → Lista, contactarla por WhatsApp desde la tarjeta.</p><p>Si no hay driver, revisar Drivers → Libres o activar recargo Especial en Ciudad y Delivery.</p><p>Comunicar al cliente con WhatsApp o Llamar.</p><p>B. Validar transferencia</p><p>Transferencias → En Espera.</p><p>Cotejar comprobante (banco activo en Control Panel → Bancos, monto, referencia).</p><p>Aprobar o Rechazar.</p><p>Si se rechaza, notificar al cliente desde la orden vinculada.</p><p>C. Cerrar la ciudad por contingencia</p><p>Control Panel → Ciudad y Delivery.</p><p>Cambiar a Advertencia o Cerrada.</p><p>Activar recargo Lluvia o Especial si aplica.</p><p>D. Aprobar recarga de driver</p><p>Panel Recargas → Por aprobar.</p><p>Validar comprobante.</p><p>Aprobar/Rechazar y notificar.</p>
+        <div class="section" id="section14">
+        <div class="collapsible">14. Buenas prácticas</div>
+        <div class="collapse-content">
+        <p>Mantener el mapa siempre visible para detectar drivers detenidos.</p><p>Revisar Órdenes → Transferencia Pendiente cada 5 minutos.</p><p>Antes de cancelar, intentar siempre WhatsApp y Llamar al cliente y a la tienda.</p><p>Cualquier cambio en Control Panel afecta a toda la ciudad — coordinar con supervisor.</p><p>Al terminar el turno, usar Cambiar operador para entregar la sesión.</p>
+        <div class="section" id="section15">
+        <div class="collapsible">15. Prioridades Operativas</div>
+        <div class="collapse-content">
+        <p>El operador debe priorizar las tareas según el impacto operativo y la experiencia del cliente.</p>
+        <div class="section" id="section16">
+        <div class="collapsible">1. Órdenes sin driver asignado.</div>
+        <div class="collapse-content">
+        
+        <div class="section" id="section17">
+        <div class="collapsible">2. Transferencias pendientes de validación.</div>
+        <div class="collapse-content">
+        
+        <div class="section" id="section18">
+        <div class="collapsible">3. Pedidos demorados o detenidos.</div>
+        <div class="collapse-content">
+        
+        <div class="section" id="section19">
+        <div class="collapsible">4. Tiendas sin respuesta.</div>
+        <div class="collapse-content">
+        
+        <div class="section" id="section20">
+        <div class="collapsible">5. Chats activos de clientes.</div>
+        <div class="collapse-content">
+        
+        <div class="section" id="section21">
+        <div class="collapsible">6. Recargas y solicitudes administrativas.</div>
+        <div class="collapse-content">
+        
+        <div class="section" id="section22">
+        <div class="collapsible">16. Tiempos Máximos Recomendados</div>
+        <div class="collapse-content">
+        <p>Para mantener una operación eficiente, se recomienda cumplir los siguientes tiempos de respuesta:</p><ul><li>Responder mensajes de clientes: menos de 2 minutos.</li></ul><ul><li>Validar transferencias: menos de 3 minutos.</li></ul><ul><li>Asignar driver a una orden: menos de 5 minutos.</li></ul><ul><li>Resolver reclamos simples: menos de 10 minutos.</li></ul><ul><li>Escalar incidencias críticas: inmediato.</li></ul>
+        <div class="section" id="section23">
+        <div class="collapsible">17. Errores Críticos</div>
+        <div class="collapse-content">
+        <p>Las siguientes acciones deben evitarse en todo momento:</p><ul><li>Cancelar órdenes sin intentar contactar al cliente y a la tienda.</li></ul><ul><li>Aprobar transferencias sin validar referencia, monto y banco.</li></ul><ul><li>Marcar órdenes como &#x27;En Camino&#x27; sin confirmación del driver.</li></ul><ul><li>Cerrar tiendas accidentalmente o sin autorización.</li></ul><ul><li>Compartir información privada de clientes, drivers o tiendas.</li></ul><ul><li>Modificar montos sin justificación operativa.</li></ul>
+        <div class="section" id="section24">
+        <div class="collapsible">18. Escalamiento al Supervisor</div>
+        <div class="collapse-content">
+        <p>El operador debe informar inmediatamente al supervisor en los siguientes casos:</p><ul><li>Clientes agresivos o amenazas.</li></ul><ul><li>Drivers accidentados o incidentes de seguridad.</li></ul><ul><li>Pedidos extraviados.</li></ul><ul><li>Cobros incorrectos o reclamos financieros.</li></ul><ul><li>Fallas masivas del sistema.</li></ul><ul><li>Caídas de métodos de pago.</li></ul><ul><li>Problemas legales o solicitudes externas sensibles.</li></ul>
+        <div class="section" id="section25">
+        <div class="collapsible">19. Indicadores de Desempeño (KPIs)</div>
+        <div class="collapse-content">
+        <p>Los siguientes indicadores permiten medir el desempeño del operador:</p><ul><li>Tiempo promedio de respuesta.</li></ul><ul><li>Tiempo promedio de validación de transferencias.</li></ul><ul><li>Cantidad de órdenes canceladas.</li></ul><ul><li>Reclamos resueltos correctamente.</li></ul><ul><li>Tiempo promedio de asignación de drivers.</li></ul><ul><li>Satisfacción general del cliente.</li></ul><ul><li>Órdenes demoradas por falta de seguimiento.</li></ul>
+        <div class="section" id="section26">
+        <div class="collapsible">20. Criterios de Calidad Operativa</div>
+        <div class="collapse-content">
+        <p>Toda acción dentro del sistema debe realizarse con criterio operativo, comunicación clara y seguimiento constante.</p><p>Toda cancelación debe quedar respaldada con una razón operativa verificable.</p><p>Cualquier cambio global dentro del Control Panel debe coordinarse previamente con supervisión.</p><p>La prioridad principal del operador es mantener la continuidad operativa y la experiencia positiva del cliente.</p>
+</div>
+</div>
+
+</div>
+
+<script>
+const collapsibles = document.querySelectorAll('.collapsible');
+
+collapsibles.forEach(c=>{
+    c.addEventListener('click', ()=>{
+        const content = c.nextElementSibling;
+        content.style.display = content.style.display === 'block' ? 'none' : 'block';
+    });
+});
+
+document.getElementById('searchInput').addEventListener('keyup', function(){
+    const value = this.value.toLowerCase();
+    document.querySelectorAll('.section').forEach(sec=>{
+        sec.style.display = sec.innerText.toLowerCase().includes(value) ? 'block' : 'none';
+    });
+});
+</script>
+
+</body>
+</html>
